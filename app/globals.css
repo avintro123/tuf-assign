@@ -3,6 +3,18 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --calendar-accent: #2563eb;
+  --calendar-accent-soft: #dbeafe;
+}
+
+.theme-nature {
+  --calendar-accent: #059669;
+  --calendar-accent-soft: #ecfdf5;
+}
+
+.theme-warm {
+  --calendar-accent: #d97706;
+  --calendar-accent-soft: #fff7ed;
 }
 
 @theme inline {
@@ -23,4 +35,8 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+.perspective-1000 {
+  perspective: 1000px;
 }
