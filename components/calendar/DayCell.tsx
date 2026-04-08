@@ -36,7 +36,7 @@ const DayCell = ({
       className={cn(
         "relative h-16 md:h-24 w-full flex flex-col items-center justify-center transition-all outline-none group border-r border-b border-gray-100 last:border-r-0",
         !isCurrentMonth
-          ? "bg-gray-50/40 text-gray-300"
+          ? "bg-gray-50/40 text-gray-300/60 opacity-50"
           : "bg-white text-gray-700 hover:bg-gray-50/80",
       )}
     >
